@@ -377,6 +377,13 @@ ul {
     100% { transform: translateY(0px); }
 }
 
+/* Animasi float lebih kecil untuk mobile agar foto tidak terpotong navbar */
+@keyframes floatMobile {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
 /* --- Section Titles --- */
 .section-title {
     font-size: 2.5rem;
@@ -799,6 +806,12 @@ footer {
     /* Hero */
     .hero { padding-top: 70px; }
     .hero-content { gap: 2rem; padding: 0 1.2rem; }
+
+    /* Foto profil tidak terpotong navbar di mobile */
+    .hero-image {
+        padding-top: 1.5rem;
+        margin-top: 0.5rem;
+    }
     .hero-text h1 { font-size: 2.6rem; line-height: 1.15; }
     .greeting     { font-size: 1rem; }
     .typing-text  { font-size: 1.2rem; }
@@ -816,6 +829,7 @@ footer {
     .image-wrapper {
         width: 240px;
         height: 240px;
+        animation: floatMobile 4s ease-in-out infinite;
     }
 
     /* About cards */

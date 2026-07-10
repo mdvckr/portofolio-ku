@@ -11,12 +11,24 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Form submission handler sederhana
+// Form Kontak → Kirim ke WhatsApp
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
     contactForm.addEventListener('submit', function(e) {
         e.preventDefault();
-        alert('Terima kasih! Pesan Anda telah terkirim.');
+
+        const nama  = this.querySelector('input[type="text"]').value.trim();
+        const email = this.querySelector('input[type="email"]').value.trim();
+        const pesan = this.querySelector('textarea').value.trim();
+
+        // Nomor WhatsApp tujuan (tanpa + dan spasi)
+        const nomorWA = '6283825290201';
+
+        const teks = `Halo Rizqi! Saya menghubungi Anda melalui portofolio.\n\n*Nama:* ${nama}\n*Email:* ${email}\n\n*Pesan:*\n${pesan}`;
+
+        const urlWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(teks)}`;
+
+        window.open(urlWA, '_blank');
         this.reset();
     });
 }
