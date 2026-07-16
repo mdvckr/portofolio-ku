@@ -148,12 +148,22 @@
     <section class="projects" id="projects">
         <div class="section-header">
             <h2 class="section-title" data-scramble="Pengalaman Kerja">Pengalaman Kerja</h2>
-            <button class="view-all" id="viewAllBtn">
-                Lihat Detail
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-            </button>
+            <div class="header-actions">
+                <div class="slider-nav">
+                    <button class="slider-btn" id="prevProjectBtn">
+                        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <button class="slider-btn" id="nextProjectBtn">
+                        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
+                <button class="view-all" id="viewAllBtn">
+                    Lihat Detail
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
         </div>
         <div class="projects-grid" id="projectsGrid"></div>
     </section>
@@ -186,6 +196,10 @@
 
                 <p class="label-red">Keahlian</p>
                 <div class="skills-tags" id="skillsTags"></div>
+                
+                <br/>
+                <p class="label-red" style="margin-top: 16px;">Proyek Pribadi</p>
+                <div class="edu-list" id="myProjectsList"></div>
             </div>
 
             <!-- Work Process -->

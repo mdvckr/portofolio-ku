@@ -1,13 +1,7 @@
-/* ============================================================
-   PORTFOLIO — Rizqi Nugroho
-   script.js  |  Data + Full Animation System
-   ============================================================ */
-
-/* ── DATA ─────────────────────────────────────────────────── */
 const projects = [
   {
     id: '01',
-    name: 'BENGKEL MEKANIK',
+    name: 'BENGKEL MEKANIK MOBIL',
     type: 'INTERNSHIP · 2022',
     image: 'https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=600',
     label: 'MEKANIK\nMONTIR',
@@ -17,7 +11,7 @@ const projects = [
     id: '02',
     name: 'PERTAMBANGAN',
     type: 'PENCATATAN KENDARAAN · 2020–2024',
-    image: 'https://images.pexels.com/photos/2101187/pexels-photo-2101187.jpeg?auto=compress&cs=tinysrgb&w=600',
+    image: 'assets/pertambangan.png',
     label: 'LOGGING\nSYSTEM',
     desc: 'Verifikasi identitas kendaraan, pengawasan antrean, koordinasi tim.',
   },
@@ -29,6 +23,22 @@ const projects = [
     label: 'LAYANAN\nPELANGGAN',
     desc: 'Pelayanan pelanggan langsung, prosedur kebersihan, kontrol kualitas.',
   },
+  {
+    id: '04',
+    name: 'BEBEK RAKYAT',
+    type: 'FREELANCE · 2026–2026',
+    image: 'https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=600',
+    label: 'FRONTLINE',
+    desc: 'Memberikan pelayanan terbaik kepada pelanggan, mengelola pesanan, dan memastikan kebersihan area.',
+  },
+  {
+    id: '05',
+    name: 'BENGKEL MOTOR',
+    type: 'FREELANCE · 2025–Sekarang',
+    image: 'assets/bengkel-motor.png',
+    label: 'MEKANIK\nMOTOR',
+    desc: 'Melakukan perawatan rutin, perbaikan sepeda motor, serta memastikan kendaraan beroperasi secara optimal.',
+  },
 ];
 
 const skills = [
@@ -36,6 +46,24 @@ const skills = [
   'MYSQL', 'LARAVEL', 'FIGMA', 'AUTOCAD',
   'MS EXCEL', 'MS WORD', 'CODING', 'TEAMWORK',
   'CRITICAL THINKING', 'NEGOTIATION',
+];
+
+const myPersonalProjects = [
+  {
+    name: 'Website Pelayanan Masyarakat',
+    tech: 'Laravel & MySQL',
+    desc: 'Platform pengaduan masyarakat terkait lingkungan di sekitar.'
+  },
+  {
+    name: 'Sistem Manajemen Inventaris UMKM',
+    tech: 'Flutter & NextJS',
+    desc: 'Aplikasi pencatatan stok barang masuk untuk gudang toko.'
+  },
+  {
+    name: 'UI/UX Aplikasi Mobile',
+    tech: 'Figma',
+    desc: 'Desain antarmuka aplikasi Bank Sampah dengan animasi prototipe.'
+  }
 ];
 
 const processSteps = [
@@ -113,6 +141,20 @@ function renderSkills() {
   if (!container) return;
   container.innerHTML = skills.map((s, i) => `
     <span class="skill-tag" style="transition-delay:${i * 0.04}s">${s}</span>
+  `).join('');
+}
+
+function renderMyProjects() {
+  const container = document.getElementById('myProjectsList');
+  if (!container) return;
+  container.innerHTML = myPersonalProjects.map((p, i) => `
+    <div class="edu-item reveal-item" style="transition-delay:${i * 0.1}s">
+      <div class="edu-row">
+        <p class="edu-degree">${p.name}</p>
+        <span class="edu-year">${p.tech}</span>
+      </div>
+      <p class="edu-school">${p.desc}</p>
+    </div>
   `).join('');
 }
 
@@ -387,6 +429,25 @@ function setupButtons() {
       document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
     });
   }
+
+  const prevBtn = document.getElementById('prevProjectBtn');
+  const nextBtn = document.getElementById('nextProjectBtn');
+  const grid = document.getElementById('projectsGrid');
+  
+  if (prevBtn && nextBtn && grid) {
+    const getScrollAmount = () => {
+      const card = grid.querySelector('.project-card');
+      return card ? card.offsetWidth + 16 : 300; // card width + gap
+    };
+
+    prevBtn.addEventListener('click', () => {
+      grid.scrollBy({ left: -getScrollAmount(), behavior: 'smooth' });
+    });
+
+    nextBtn.addEventListener('click', () => {
+      grid.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
+    });
+  }
 }
 
 /* ── INIT ────────────────────────────────────────────────── */
@@ -394,6 +455,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* Render content first */
   renderProjects();
   renderSkills();
+  renderMyProjects();
   renderProcess();
   renderContact();
 

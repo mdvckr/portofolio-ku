@@ -598,12 +598,56 @@ body:has(button:hover) #cursor-dot {
 }
 
 .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 24px;
+}
+
+.projects-grid::-webkit-scrollbar {
+  display: none;
+}
+.projects-grid {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
   gap: 16px;
 }
 
+.slider-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.slider-btn {
+  background: var(--card);
+  border: 1px solid var(--border-2);
+  color: var(--w50);
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.slider-btn:hover {
+  color: var(--white);
+  border-color: var(--red);
+  background: rgba(192,0,10,0.06);
+}
+
 .project-card {
+  flex: 0 0 calc(33.333% - 11px);
+  scroll-snap-align: start;
   position: relative;
   overflow: hidden;
   background: var(--card);
@@ -1218,7 +1262,7 @@ body:has(button:hover) #cursor-dot {
 
 /* ── RESPONSIVE ── */
 @media (max-width: 1024px) {
-  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .project-card { flex: 0 0 calc(50% - 8px); }
   .about-grid { grid-template-columns: 1fr 1fr; }
   .quote-card { grid-column: 1 / -1; }
 }
@@ -1228,7 +1272,7 @@ body:has(button:hover) #cursor-dot {
   .about-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .contact-right { flex-direction: column; }
-  .projects-grid { grid-template-columns: 1fr; }
+  .project-card { flex: 0 0 85%; }
 }
 
 @media (max-width: 600px) {
@@ -1237,11 +1281,26 @@ body:has(button:hover) #cursor-dot {
 
   .nav { padding: 16px 16px 10px; }
 
+  .hero {
+    justify-content: flex-start;
+    padding-top: 120px;
+  }
+
+  .hero-hello {
+    position: relative;
+    top: auto;
+    left: auto;
+    padding: 0 16px;
+    margin-bottom: 16px;
+    font-size: 28px;
+  }
+
   .hero-bottom {
     flex-direction: column;
     align-items: flex-start;
     gap: 24px;
-    padding: 0 16px 80px;
+    padding: 0 16px 40px;
+    margin-top: 0;
   }
 
   .hero-stats { text-align: left; }
@@ -1250,7 +1309,7 @@ body:has(button:hover) #cursor-dot {
 
   .hero-callout, .scroll-hint { display: none; }
 
-  .hero-photo { max-width: 92vw; height: 78vh; min-width: 0; }
+  .hero-photo { max-width: 100vw; height: 75vh; min-width: 0; }
 
   .projects, .about, .contact { padding: 56px 16px; }
 
