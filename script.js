@@ -1,180 +1,427 @@
+/* ═══════════════════════════════════════════════
+   PROJECT DATA
+═══════════════════════════════════════════════ */
 const projects = [
   {
-    id: '01',
-    name: 'BENGKEL MEKANIK MOBIL',
-    type: 'INTERNSHIP · 2022',
-    image: 'https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=600',
-    label: 'MEKANIK\nMONTIR',
-    desc: 'Mendiagnosa kerusakan mesin, komunikasi pelanggan, dan kerja tim.',
+    id: "Website Sibantu",
+    img: "assets/project-1.png",
+    gallery: ["assets/project-1.png", "assets/project-1-login.png", "assets/project-1-campags.png"],
+    title: "Website Sibantu",
+    desc: "Halaman landing page produk sinematik yang dirancang dengan pendekatan visual elegan dan interaksi murni berbasis CSS serta JavaScript standar.",
+    overview: "Si Bantu hadir sebagai solusi berbasis teknologi untuk memperkuat solidaritas sosial di Indonesia. Kami menyediakan wadah yang aman dan transparan bagi individu maupun komunitas yang membutuhkan bantuan agar dapat terhubung secara langsung dengan sumber daya, donatur, serta relawan yang tepat. Melalui ekosistem yang terintegrasi, Si Bantu tidak hanya berfokus pada penyaluran bantuan jangka pendek, tetapi juga mendorong terciptanya gerakan kepedulian sosial yang berkelanjutan, merata, dan berdampak luas bagi masyarakat di seluruh pelosok nusantara.",
+    year: "2024", role: "FRONT-END, BACK-END",
+    stack: ["Laravel", "PHP", "MySQL", "Tailwind"],
+    links: [
+      { label: "View case", href: "#", isModal: true },
+      { label: "Live site", href: "https://example.com" },
+      { label: "Source", href: "https://github.com/EvilAekt/website_sibantu" },
+    ],
   },
   {
-    id: '02',
-    name: 'PERTAMBANGAN',
-    type: 'PENCATATAN KENDARAAN · 2020–2024',
-    image: 'assets/pertambangan.png',
-    label: 'LOGGING\nSYSTEM',
-    desc: 'Verifikasi identitas kendaraan, pengawasan antrean, koordinasi tim.',
+    id: "Brand Lustreco",
+    img: "assets/project-2.png",
+    gallery: ["assets/project-2.png", "assets/project-2-login.png", "assets/project-2-shop.png"],
+    title: "Lustreco",
+    desc: "Lustreco adalah platform e-commerce modern berbasis web yang berfokus pada penjualan produk fesyen pria dan streetwear (seperti hoodie, t-shirt, dan pants). Website ini dirancang dengan gaya minimalis, elegan, dan user-friendly, dilengkapi dengan fitur navigasi lengkap mulai dari halaman utama sinematik, katalog produk dengan sistem filter, hingga manajemen akun pengguna dan keranjang belanja.",
+    overview: "Lustreco adalah proyek pengembangan situs web e-commerce fashion yang dirancang untuk memberikan pengalaman berbelanja online yang mulus dan bergaya bagi konsumen muda. Mengusung estetika desain minimalis dengan dominasi warna monokrom, platform ini memudahkan pengguna dalam menjelajahi produk streetwear, melakukan filter pencarian berdasarkan kategori, serta mengelola akun dan transaksi secara mandiri.",
+    year: "2025", role: "BACK-END, FRONT-END",
+    stack: ["Laravel", "PHP", "MySQL", "Tailwind"],
+    links: [
+      { label: "View case", href: "#", isModal: true },
+      { label: "Live site", href: "https://lustreco.gamer.gd" },
+      { label: "Source", href: "https://github.com/mdvckr/Lustreco_" },
+    ],
   },
   {
-    id: '03',
-    name: 'DEPOT AIR GALON',
-    type: 'KARYAWAN ISI ULANG · 2023–2024',
-    image: 'https://images.pexels.com/photos/3768911/pexels-photo-3768911.jpeg?auto=compress&cs=tinysrgb&w=600',
-    label: 'LAYANAN\nPELANGGAN',
-    desc: 'Pelayanan pelanggan langsung, prosedur kebersihan, kontrol kualitas.',
+    id: "Design Aplikasi Bank Sampah",
+    img: "assets/project-3.png",
+    gallery: ["assets/project-3.png"],
+    title: "Design Aplikasi Bank Sampah",
+    desc: "Desain landing page web yang interaktif dan ramah lingkungan untuk mempromosikan aplikasi seluler Bank Sampah. Halaman ini menampilkan tajuk utama yang kuat di sebelah kiri, tombol ajakan bertindak (CTA), serta visual tiga mockup ponsel (smartphone) di sebelah kanan yang memperlihatkan antarmuka aplikasi secara nyata (mulai dari halaman Login, Profil, hingga Beranda",
+    overview: "Bank Sampah Landing Page adalah halaman promosi aplikasi yang dirancang untuk memperkenalkan pengelolaan sampah digital. Mengusung skema warna gradasi hijau yang segar, situs ini bertujuan untuk mengedukasi dan mengajak masyarakat mengelola sampah rumah tangga dengan mudah, mengubahnya menjadi rupiah dan poin, serta berpartisipasi langsung dalam menjaga kelestarian lingkungan di Indonesia.",
+    year: "2024", role: "UI/UX DESIGNER",
+    stack: ["Figma"],
+    links: [
+      { label: "View case", href: "#", isModal: true },
+      { label: "Mockup", href: "https://www.figma.com/design/VOI3sTDqKAo9iWuC3IXYOj/Bank-Sampah?node-id=1-2&t=OFeLN7Tprs51OuKh-1" }
+    ],
   },
   {
-    id: '04',
-    name: 'BEBEK RAKYAT',
-    type: 'FREELANCE · 2026–2026',
-    image: 'https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=600',
-    label: 'FRONTLINE',
-    desc: 'Memberikan pelayanan terbaik kepada pelanggan, mengelola pesanan, dan memastikan kebersihan area.',
+    id: "Design Website Burger",
+    img: "assets/project-4.png",
+    gallery: ["assets/project-4.png", "assets/project-4-burger.png", "assets/project-4-about.png"],
+    title: "Design Website Burger",
+    desc: "Desain landing page web untuk restoran burger dengan estetika modern dan user-friendly.",
+    overview: "Landing page interaktif untuk restoran burger yang menampilkan menu lengkap, promosi spesial, dan fitur pemesanan online.",
+    year: "2024", role: "UI/UX DESIGNER",
+    stack: ["Figma"],
+    links: [
+      { label: "View case", href: "#", isModal: true },
+      { label: "Mockup", href: "https://www.figma.com/design/ETOF3NHM9TnIFZ0IuJ6abo/24.02.1155?node-id=0-1&t=TZAvPSDfGfFHesLR-1" }
+    ],
   },
   {
-    id: '05',
-    name: 'BENGKEL MOTOR',
-    type: 'FREELANCE · 2025–Sekarang',
-    image: 'assets/bengkel-motor.png',
-    label: 'MEKANIK\nMOTOR',
-    desc: 'Melakukan perawatan rutin, perbaikan sepeda motor, serta memastikan kendaraan beroperasi secara optimal.',
+    id: "Pengaduan Masyarakat",
+    img: "assets/project-5.png",
+    gallery: ["assets/project-5.png", "assets/project-5-login.png", "assets/project-5-dashboard.png"],
+    title: "Pengaduan Masyarakat Sumberarum Berbasis Web",
+    desc: "E-Lapor Sumberarum adalah platform digital layanan pengaduan masyarakat resmi untuk tingkat Kalurahan Sumberarum. Website ini dirancang untuk menjembatani komunikasi antara warga dan perangkat kelurahan secara transparan, cepat, dan terstruktur. Platform ini memfasilitasi warga untuk melaporkan berbagai masalah infrastruktur maupun fasilitas umum secara online, serta menyediakan sistem dasbor administratif bagi petugas untuk mengelola, memverifikasi, dan menindaklanjuti setiap laporan.",
+    overview: "E-Lapor Sumberarum adalah proyek pengembangan sistem layanan pengaduan warga berbasis web yang bertujuan untuk meningkatkan transparansi dan kecepatan pelayanan publik di tingkat kelurahan. Sistem ini dilengkapi dengan portal informasi publik, alur pelaporan yang mudah, halaman autentikasi warga dan admin, serta dasbor manajemen interaktif untuk memantau status penanganan masalah secara real-time.",
+    year: "2026", role: "BACK-END & FRONT-END",
+    stack: ["Laravel", "PHP", "MySQL", "Tailwind", "CSS"],
+    links: [
+      { label: "View case", href: "#", isModal: true },
+      { label: "Live site", href: "https://example.com" },
+      { label: "Source", href: "https://github.com/mdvckr/sumberarum" },
+
+    ],
+  },
+  {
+    id: "Website Hot Wheels",
+    img: "assets/project-6.png",
+    gallery: ["assets/project-6.png", "assets/project-6-landing.png"],
+    title: "Website Hot Wheels",
+    desc: "Sebuah antarmuka frontend e-commerce bertema retro-pixel dengan estetika gelap (dark mode) yang dirancang khusus untuk para kolektor mainan diecast Hot Wheels. Website ini menampilkan desain yang unik dan tajam dengan tipografi bergaya 8-bit/pixel, navigasi menu lengkap, serta tata letak interaktif yang menyoroti produk mobil edisi terbatas, kategori koleksi, serta keunggulan toko.",
+    overview: "Hot Wheels Collector Store adalah proyek pengembangan antarmuka web e-commerce interaktif yang berfokus pada komunitas kolektor mainan diecast. Menggunakan gaya visual bertema pixel-art dengan palet warna gelap yang maskulin dan aksen merah-kuning, platform ini menghadirkan pengalaman jelajah (browsing) yang imersif untuk produk-produk mobil langka, penjelajahan kategori produk, serta informasi keunggulan layanan toko.",
+    year: "2024", role: "DESIGN & FRONT-END",
+    stack: ["Laravel", "PHP", "Tailwind"],
+    links: [
+      { label: "View case", href: "#", isModal: true },
+      { label: "Source", href: "https://github.com/mdvckr/Hot-Wheels" },
+    ],
   },
 ];
 
-const skills = [
-  'HTML', 'CSS', 'JAVASCRIPT', 'PHP',
-  'MYSQL', 'LARAVEL', 'FIGMA', 'AUTOCAD',
-  'MS EXCEL', 'MS WORD', 'CODING', 'TEAMWORK',
-  'CRITICAL THINKING', 'NEGOTIATION',
-];
-
-const myPersonalProjects = [
-  {
-    name: 'Website Pelayanan Masyarakat',
-    tech: 'Laravel & MySQL',
-    desc: 'Platform pengaduan masyarakat terkait lingkungan di sekitar.'
-  },
-  {
-    name: 'Sistem Manajemen Inventaris UMKM',
-    tech: 'Flutter & NextJS',
-    desc: 'Aplikasi pencatatan stok barang masuk untuk gudang toko.'
-  },
-  {
-    name: 'UI/UX Aplikasi Mobile',
-    tech: 'Figma',
-    desc: 'Desain antarmuka aplikasi Bank Sampah dengan animasi prototipe.'
-  }
-];
-
-const processSteps = [
-  { num: '01', icon: 'search', title: 'ANALISIS', desc: 'Memahami masalah secara mendalam sebelum bertindak.' },
-  { num: '02', icon: 'bulb',   title: 'IDEASI',   desc: 'Merancang solusi kreatif dan inovatif.' },
-  { num: '03', icon: 'code',   title: 'CODING',   desc: 'Membangun aplikasi yang fungsional dan responsif.' },
-  { num: '04', icon: 'pen',    title: 'DESAIN',   desc: 'Antarmuka yang intuitif dan menarik secara visual.' },
-  { num: '05', icon: 'send',   title: 'DELIVER',  desc: 'Menyelesaikan proyek tepat waktu, kualitas terbaik.' },
-];
-
+/* ═══════════════════════════════════════════════
+   CONTACT DATA
+═══════════════════════════════════════════════ */
 const contactItems = [
-  { icon: 'mail',  label: 'Email',     text: 'riskek038@gmail.com',           href: 'mailto:riskek038@gmail.com' },
-  { icon: 'phone', label: 'WhatsApp',  text: '+62 838-2529-0201',             href: 'https://wa.me/6283825290201' },
-  { icon: 'inst',  label: 'Instagram', text: '@wndfck_',                      href: 'https://instagram.com/wndfck_' },
-  { icon: 'code',  label: 'GitHub',    text: 'github.com/mdvckr',             href: 'https://github.com/mdvckr' },
-  { icon: 'pin',   label: 'Alamat',    text: 'Sleman, Yogyakarta',            href: null },
+  { icon: 'mail',  label: 'Email',     text: 'riskek038@gmail.com',  href: 'mailto:riskek038@gmail.com' },
+  { icon: 'phone', label: 'WhatsApp',  text: '+62 838-2529-0201',    href: 'https://wa.me/6283825290201' },
+  { icon: 'inst',  label: 'Instagram', text: '@wndfck_',             href: 'https://instagram.com/wndfck_' },
+  { icon: 'code',  label: 'GitHub',    text: 'github.com/mdvckr',    href: 'https://github.com/mdvckr' },
+  { icon: 'pin',   label: 'Location',  text: 'Sleman, Yogyakarta',   href: null },
 ];
 
-/* ── SVG ICONS ─────────────────────────────────────────────── */
 const icons = {
-  search: '<circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>',
-  bulb:   '<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
-  pen:    '<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>',
-  code:   '<path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>',
-  send:   '<path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>',
-  mail:   '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/>',
-  phone:  '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
-  inst:   '<rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>',
-  pin:    '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
-  globe:  '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
+  mail:  '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/>',
+  phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
+  inst:  '<rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>',
+  code:  '<path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>',
+  pin:   '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
 };
 
-function svgIcon(name, size = 24) {
-  return `<svg viewBox="0 0 ${size} ${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icons[name] || ''}</svg>`;
+function svgIcon(name) {
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icons[name] || ''}</svg>`;
 }
 
-/* ── RENDER ─────────────────────────────────────────────────── */
-function renderProjects() {
-  const grid = document.getElementById('projectsGrid');
-  if (!grid) return;
-  grid.innerHTML = projects.map((p, i) => `
-    <article class="project-card" style="transition-delay:${i * 0.12}s" data-id="${p.id}">
-      <div class="project-img-wrap">
-        <img src="${p.image}" alt="${p.name}" class="project-img" loading="lazy" />
-        <div class="project-img-overlay"></div>
-        <div class="project-label">${p.label}</div>
-      </div>
-      <div class="project-info">
-        <div>
-          <span class="project-id">${p.id}</span>
-          <span class="project-name">${p.name}</span>
-          <p class="project-type">${p.type}</p>
-        </div>
-        <svg class="icon-sm project-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </div>
-    </article>
-  `).join('');
+/* ═══════════════════════════════════════════════
+   PRELOADER — GSAP Timeline
+═══════════════════════════════════════════════ */
+function initPreloader() {
+  const preloader = document.querySelector('.preloader');
+  const bar = document.querySelector('.preloader-bar');
+  const pct = document.querySelector('.preloader-percent');
 
-  /* 3D Tilt on cards */
-  grid.querySelectorAll('.project-card').forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const r = card.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width  - 0.5;
-      const y = (e.clientY - r.top)  / r.height - 0.5;
-      card.style.transform = `perspective(600px) rotateY(${x * 8}deg) rotateX(${-y * 6}deg) translateY(-4px)`;
-    });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
-    });
+  if (!preloader || !bar || typeof gsap === 'undefined') return;
+
+  let progress = { val: 0 };
+  const tl = gsap.timeline();
+
+  // Animate the loading bar counter
+  tl.to(progress, {
+    val: 100,
+    duration: 2.2,
+    ease: 'power2.out',
+    onUpdate() {
+      const v = Math.round(progress.val);
+      bar.style.width = v + '%';
+      if (pct) pct.textContent = v + '%';
+    },
+    onComplete() {
+      // After bar fills → fade out preloader
+      gsap.to(preloader, {
+        opacity: 0,
+        scale: 0.94,
+        duration: 0.8,
+        ease: 'power3.in',
+        onComplete() {
+          preloader.style.display = 'none';
+          // Trigger hero reveal
+          revealHero();
+        }
+      });
+    }
   });
 }
 
-function renderSkills() {
-  const container = document.getElementById('skillsTags');
-  if (!container) return;
-  container.innerHTML = skills.map((s, i) => `
-    <span class="skill-tag" style="transition-delay:${i * 0.04}s">${s}</span>
-  `).join('');
+/* ═══════════════════════════════════════════════
+   HERO REVEAL — GSAP Timeline
+═══════════════════════════════════════════════ */
+function revealHero() {
+  if (typeof gsap === 'undefined') return;
+
+  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+  tl.from('.hero-eyebrow', { opacity: 0, y: 24, filter: 'blur(12px)', duration: 0.8 })
+    .from('.hero-line', { opacity: 0, y: 60, filter: 'blur(10px)', duration: 1.1, stagger: 0.14 }, '-=0.4')
+    .from('.hero-sub',  { opacity: 0, y: 32, filter: 'blur(8px)',  duration: 0.8 }, '-=0.6')
+    .from('.hero-cta',  { opacity: 0, y: 28, duration: 0.7, stagger: 0.12 }, '-=0.5')
+    .from('.hero-spline', { opacity: 0, x: 60, duration: 1.6, ease: 'power2.out' }, '-=1.2')
+    .from('.scroll-indicator', { opacity: 0, duration: 0.6 }, '-=0.3')
+    .call(() => { initScroll(); });
+
+  // Floating orbs perpetual animation
+  gsap.to('.glow-orb', {
+    y: -22,
+    duration: 3,
+    repeat: -1,
+    yoyo: true,
+    ease: 'power1.inOut',
+    stagger: 0.7,
+  });
+
+  // Btn-hire pulse glow
+  gsap.to('.btn-hire', {
+    boxShadow: '0 0 50px -8px rgba(0,240,255,0.7)',
+    duration: 1.8,
+    repeat: -1,
+    yoyo: true,
+    ease: 'power1.inOut',
+  });
 }
 
-function renderMyProjects() {
-  const container = document.getElementById('myProjectsList');
-  if (!container) return;
-  container.innerHTML = myPersonalProjects.map((p, i) => `
-    <div class="edu-item reveal-item" style="transition-delay:${i * 0.1}s">
-      <div class="edu-row">
-        <p class="edu-degree">${p.name}</p>
-        <span class="edu-year">${p.tech}</span>
+/* ═══════════════════════════════════════════════
+   RENDER PROJECTS
+═══════════════════════════════════════════════ */
+function renderProjects() {
+  const grid = document.getElementById('projectsGrid');
+  if (!grid) return;
+
+  grid.innerHTML = projects.map((p, i) => {
+    const gallery = p.gallery.map(g => g.startsWith('/') ? g.slice(1) : g);
+    return `
+      <article class="project-card" data-id="${p.id}">
+        <div class="project-img-wrap">
+          <div class="project-img-slider" data-current-slide="0">
+            <div class="project-slides">
+              ${gallery.map((g, si) => `
+                <img src="${g}" alt="${p.title} ${si+1}" class="project-slide-img ${si===0?'active':''}" loading="lazy"/>
+              `).join('')}
+            </div>
+            ${gallery.length > 1 ? `
+              <button class="slider-arrow prev-slide-btn" onclick="changeSlide(event,-1)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="slider-arrow next-slide-btn" onclick="changeSlide(event,1)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+              <div class="slide-dots">
+                ${gallery.map((_,di)=>`<span class="slide-dot ${di===0?'active':''}" onclick="setSlide(event,${di})"></span>`).join('')}
+              </div>
+            ` : ''}
+          </div>
+          <div class="project-img-overlay"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-text-content">
+            <h3 class="project-title">${p.title}</h3>
+            <p class="project-desc">${p.desc}</p>
+          </div>
+          <div class="project-tags">
+            ${p.stack.map(t=>`<span class="project-tag-pill">${t}</span>`).join('')}
+          </div>
+          <div class="project-actions-row">
+            <button class="project-action-btn primary-case-btn" onclick="openProjectModal('${p.id.replace(/'/g, "\\'")}')">
+              <span>View case</span>
+              <svg class="project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+              </svg>
+            </button>
+            ${p.links.filter(l => !l.isModal).map(l => `
+              <a href="${l.href}" target="_blank" rel="noopener" class="project-action-btn">
+                <span>${l.label}</span>
+                <svg class="project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            `).join('')}
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  // 3D Tilt
+  grid.querySelectorAll('.project-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      if (e.target.closest('.slider-arrow,.slide-dots')) { card.style.transform = ''; return; }
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top)  / r.height - 0.5;
+      card.style.transform = `perspective(900px) rotateY(${x*9}deg) rotateX(${-y*7}deg) translateY(-6px)`;
+    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+  });
+}
+
+/* ═══════════════════════════════════════════════
+   PROJECT MODAL FUNCTIONS
+═══════════════════════════════════════════════ */
+window.openProjectModal = function(id) {
+  const p = projects.find(item => item.id === id);
+  if (!p) return;
+
+  const modal = document.getElementById('projectModal');
+  const body = document.getElementById('modalBody');
+  const headerTitle = document.getElementById('detailHeaderTitle');
+  if (!modal || !body) return;
+
+  if (headerTitle) headerTitle.textContent = p.title;
+
+  const gallery = p.gallery.map(g => g.startsWith('/') ? g.slice(1) : g);
+
+  body.innerHTML = `
+    <!-- Detail Page Hero / Top Gallery Slider -->
+    <div class="detail-hero-wrap">
+      <div class="project-img-slider modal-slider" data-current-slide="0">
+        <div class="project-slides">
+          ${gallery.map((g, si) => `
+            <img src="${g}" alt="${p.title} ${si+1}" class="project-slide-img ${si===0?'active':''}" />
+          `).join('')}
+        </div>
+        ${gallery.length > 1 ? `
+          <button class="slider-arrow prev-slide-btn" onclick="changeSlide(event,-1)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="slider-arrow next-slide-btn" onclick="changeSlide(event,1)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+          <div class="slide-dots">
+            ${gallery.map((_,di)=>`<span class="slide-dot ${di===0?'active':''}" onclick="setSlide(event,${di})"></span>`).join('')}
+          </div>
+        ` : ''}
       </div>
-      <p class="edu-school">${p.desc}</p>
     </div>
-  `).join('');
-}
 
-function renderProcess() {
-  const container = document.getElementById('processList');
-  if (!container) return;
-  container.innerHTML = processSteps.map((step, i) => `
-    <div class="process-step" style="transition-delay:${i * 0.1}s">
-      <div class="process-left">
-        <span class="process-num">${step.num}</span>
-        <div class="process-icon-circle">${svgIcon(step.icon)}</div>
+    <!-- Full Content Container -->
+    <div class="detail-content-container">
+      <div class="detail-meta-bar">
+        <div class="detail-meta-item">
+          <span class="detail-meta-label">ROLE</span>
+          <span class="detail-meta-val">${p.role || 'FRONT-END, BACK-END'}</span>
+        </div>
+        <div class="detail-meta-item">
+          <span class="detail-meta-label">YEAR</span>
+          <span class="detail-meta-val">${p.year || '2024'}</span>
+        </div>
+        <div class="detail-meta-item">
+          <span class="detail-meta-label">TECH STACK</span>
+          <div class="project-tags">
+            ${p.stack.map(t => `<span class="project-tag-pill">${t}</span>`).join('')}
+          </div>
+        </div>
       </div>
-      <div class="process-content">
-        <p class="process-title">${step.title}</p>
-        <p class="process-desc">${step.desc}</p>
+
+      <h1 class="detail-project-title">${p.title}</h1>
+      
+      <div class="detail-overview-card">
+        <h3 class="detail-section-subtitle">Project Overview</h3>
+        <p>${p.overview || p.desc}</p>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="detail-actions-row">
+        ${p.links.filter(l => !l.isModal).map(l => `
+          <a href="${l.href}" target="_blank" rel="noopener" class="project-action-btn ${l.label.toLowerCase().includes('live') ? 'primary-case-btn' : ''}">
+            <span>${l.label}</span>
+            <svg class="project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+            </svg>
+          </a>
+        `).join('')}
       </div>
     </div>
-  `).join('');
+  `;
+
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+  const modalGallery = body.querySelector('.detail-hero-wrap');
+  if (modalGallery) enableSliderSwipe(modalGallery);
+};
+
+window.closeProjectModal = function() {
+  const modal = document.getElementById('projectModal');
+  if (modal) {
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+};
+
+// Close modal on Escape key
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeProjectModal();
+});
+
+/* ═══════════════════════════════════════════════
+   SLIDER CONTROLS
+═══════════════════════════════════════════════ */
+window.changeSlide = function(e, dir) {
+  e.stopPropagation();
+  const slider = e.currentTarget.closest('.project-img-slider');
+  const slides = slider.querySelectorAll('.project-slide-img');
+  const dots   = slider.querySelectorAll('.slide-dot');
+  let cur = parseInt(slider.getAttribute('data-current-slide') || '0');
+  slides[cur].classList.remove('active');
+  if (dots[cur]) dots[cur].classList.remove('active');
+  cur = (cur + dir + slides.length) % slides.length;
+  slides[cur].classList.add('active');
+  if (dots[cur]) dots[cur].classList.add('active');
+  slider.setAttribute('data-current-slide', cur);
+};
+
+window.setSlide = function(e, idx) {
+  e.stopPropagation();
+  const slider = e.currentTarget.closest('.project-img-slider');
+  const slides = slider.querySelectorAll('.project-slide-img');
+  const dots   = slider.querySelectorAll('.slide-dot');
+  let cur = parseInt(slider.getAttribute('data-current-slide') || '0');
+  slides[cur].classList.remove('active');
+  if (dots[cur]) dots[cur].classList.remove('active');
+  slides[idx].classList.add('active');
+  if (dots[idx]) dots[idx].classList.add('active');
+  slider.setAttribute('data-current-slide', idx);
+};
+
+// Add touch swipe and mouse drag functionality to sliders
+function enableSliderSwipe(container) {
+  let startX = 0;
+  let isDragging = false;
+
+  container.addEventListener('touchstart', e => {
+    startX = e.touches[0].clientX;
+    isDragging = true;
+  }, { passive: true });
+
+  container.addEventListener('touchend', e => {
+    if (!isDragging) return;
+    isDragging = false;
+    const diffX = e.changedTouches[0].clientX - startX;
+    if (Math.abs(diffX) > 40) {
+      const slider = container.querySelector('.project-img-slider') || container;
+      const fakeEvent = { stopPropagation: () => {}, currentTarget: slider };
+      if (diffX < 0) {
+        window.changeSlide(fakeEvent, 1);
+      } else {
+        window.changeSlide(fakeEvent, -1);
+      }
+    }
+  }, { passive: true });
 }
 
+/* ═══════════════════════════════════════════════
+   RENDER CONTACT ITEMS
+═══════════════════════════════════════════════ */
 function renderContact() {
   const container = document.getElementById('contactList');
   if (!container) return;
@@ -182,293 +429,325 @@ function renderContact() {
     const inner = `
       <div class="contact-icon">${svgIcon(item.icon)}</div>
       <div>
-        <p style="font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:2px">${item.label}</p>
+        <p style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:2px">${item.label}</p>
         <span class="contact-text">${item.text}</span>
       </div>`;
     return item.href
-      ? `<a href="${item.href}" target="_blank" rel="noopener" class="contact-row" style="text-decoration:none;transition-delay:${i*0.1}s">${inner}</a>`
-      : `<div class="contact-row" style="transition-delay:${i*0.1}s">${inner}</div>`;
+      ? `<a href="${item.href}" target="_blank" rel="noopener" class="contact-row" style="text-decoration:none;transition-delay:${i*.08}s">${inner}</a>`
+      : `<div class="contact-row" style="transition-delay:${i*.08}s">${inner}</div>`;
   }).join('');
 }
 
-/* ── PAGE LOADER ─────────────────────────────────────────── */
-function setupLoader() {
-  const loader = document.getElementById('page-loader');
-  const fill   = document.getElementById('loaderFill');
-  if (!loader) return;
+/* ═══════════════════════════════════════════════
+   LOCOMOTIVE SCROLL + GSAP ScrollTrigger PROXY
+═══════════════════════════════════════════════ */
+function initScroll() {
+  if (typeof LocomotiveScroll === 'undefined' || typeof ScrollTrigger === 'undefined') {
+    setupFallback();
+    return;
+  }
 
-  let progress = 0;
-  const interval = setInterval(() => {
-    progress += Math.random() * 18 + 5;
-    if (progress >= 100) { progress = 100; clearInterval(interval); }
-    if (fill) fill.style.width = progress + '%';
-    if (progress === 100) {
-      setTimeout(() => {
-        loader.classList.add('hidden');
-        startHeroCounters();
-      }, 300);
+  gsap.registerPlugin(ScrollTrigger);
+
+  const locoScroll = new LocomotiveScroll({
+    el: document.querySelector('#js-scroll'),
+    smooth: true,
+    multiplier: 0.9,
+    class: 'is-inview',
+  });
+
+  // Sync locomotive scroll with ScrollTrigger
+  locoScroll.on('scroll', ScrollTrigger.update);
+
+  ScrollTrigger.scrollerProxy('#js-scroll', {
+    scrollTop(value) {
+      return arguments.length
+        ? locoScroll.scrollTo(value, { duration: 0, disableLerp: true })
+        : locoScroll.scroll.instance.scroll.y;
+    },
+    getBoundingClientRect() {
+      return { top: 0, left: 0, width: window.innerWidth, height: window.innerHeight };
+    },
+    pinType: document.querySelector('#js-scroll').style.transform ? 'transform' : 'fixed',
+  });
+
+  ScrollTrigger.addEventListener('refresh', () => locoScroll.update());
+  ScrollTrigger.refresh();
+
+  // Scroll progress bar
+  const progressBar = document.getElementById('scroll-progress');
+  if (progressBar) {
+    locoScroll.on('scroll', ({ scroll, limit }) => {
+      const pct = (scroll.y / limit.y) * 100;
+      progressBar.style.width = pct + '%';
+    });
+  }
+
+  // Nav active, scrolled, and hide-on-scroll
+  const nav = document.getElementById('mainNav');
+  const navLinks = nav ? nav.querySelectorAll('.nav-link') : [];
+  let lastScrollY = 0;
+  locoScroll.on('scroll', ({ scroll }) => {
+    if (!nav) return;
+    nav.classList.toggle('scrolled', scroll.y > 60);
+    const isScrollingDown = scroll.y > lastScrollY && scroll.y > 80;
+    const isScrollingUp = scroll.y < lastScrollY;
+    nav.classList.toggle('hidden', isScrollingDown);
+    if (isScrollingUp) nav.classList.remove('hidden');
+    lastScrollY = scroll.y;
+  });
+
+  // Scroll-triggered stagger animations
+  const aboutLeft = document.querySelector('.about-left');
+  if (aboutLeft) {
+    gsap.from('.about-left', {
+      x: -60, opacity: 0, filter: 'blur(10px)', duration: 1,
+      scrollTrigger: {
+        trigger: '.about-section',
+        scroller: '#js-scroll',
+        start: 'top 75%',
+        toggleActions: 'play none none none',
+      }
+    });
+  }
+
+  gsap.from('.about-right', {
+    x: 60, opacity: 0, filter: 'blur(10px)', duration: 1,
+    scrollTrigger: {
+      trigger: '.about-section',
+      scroller: '#js-scroll',
+      start: 'top 75%',
+      toggleActions: 'play none none none',
     }
-  }, 80);
+  });
+
+  // Tech cards stagger
+  gsap.from('.tech-card', {
+    y: 30, opacity: 0, scale: 0.9,
+    duration: 0.6, stagger: 0.07,
+    scrollTrigger: {
+      trigger: '.tech-grid',
+      scroller: '#js-scroll',
+      start: 'top 80%',
+    }
+  });
+
+  // Project cards stagger
+  gsap.from('.project-card', {
+    y: 60, opacity: 0, scale: 0.95,
+    duration: 0.8, stagger: 0.12,
+    scrollTrigger: {
+      trigger: '#projects',
+      scroller: '#js-scroll',
+      start: 'top 70%',
+    }
+  });
+
+  // Contact left section animation
+  gsap.from('.contact-left', {
+    x: -50, opacity: 0, filter: 'blur(8px)',
+    duration: 0.9,
+    scrollTrigger: {
+      trigger: '.contact',
+      scroller: '#js-scroll',
+      start: 'top 75%',
+    }
+  });
+
+  // Contact form fade in
+  gsap.from('.contact-form', {
+    x: 50, opacity: 0, filter: 'blur(8px)',
+    duration: 0.9,
+    scrollTrigger: {
+      trigger: '.contact',
+      scroller: '#js-scroll',
+      start: 'top 75%',
+    }
+  });
+
+  // Footer slide up
+  gsap.from('.footer-content', {
+    y: 50, opacity: 0, filter: 'blur(8px)', duration: 1,
+    scrollTrigger: {
+      trigger: '.footer',
+      scroller: '#js-scroll',
+      start: 'top 85%',
+    }
+  });
+
+  window._locoScroll = locoScroll;
 }
 
-/* ── CURSOR GLOW ─────────────────────────────────────────── */
+/* ═══════════════════════════════════════════════
+   FALLBACK: IntersectionObserver (no Locomotive)
+═══════════════════════════════════════════════ */
+function setupFallback() {
+  const observer = new IntersectionObserver(
+    entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); observer.unobserve(e.target); } }),
+    { threshold: 0.12 }
+  );
+  document.querySelectorAll('.project-card, .tech-card, .contact-row, .profile-card-mini, .reveal-item').forEach(el => observer.observe(el));
+
+  const nav = document.getElementById('mainNav');
+  const progressBar = document.getElementById('scroll-progress');
+  window.addEventListener('scroll', () => {
+    if (nav) nav.classList.toggle('scrolled', window.scrollY > 60);
+    if (progressBar) {
+      const pct = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight) * 100;
+      progressBar.style.width = pct + '%';
+    }
+  }, { passive: true });
+}
+
+/* ═══════════════════════════════════════════════
+   CURSOR
+═══════════════════════════════════════════════ */
 function setupCursor() {
   const glow = document.getElementById('cursor-glow');
   const dot  = document.getElementById('cursor-dot');
   if (!glow || !dot) return;
 
   let mx = window.innerWidth / 2, my = window.innerHeight / 2;
-  let glowX = mx, glowY = my;
+  let gx = mx, gy = my;
 
   document.addEventListener('mousemove', e => {
     mx = e.clientX; my = e.clientY;
     dot.style.transform = `translate(calc(${mx}px - 50%), calc(${my}px - 50%))`;
   });
 
-  /* Smooth lag for glow */
-  (function animateGlow() {
-    glowX += (mx - glowX) * 0.06;
-    glowY += (my - glowY) * 0.06;
-    glow.style.transform = `translate(calc(${glowX}px - 50%), calc(${glowY}px - 50%))`;
-    requestAnimationFrame(animateGlow);
+  (function loop() {
+    gx += (mx - gx) * 0.06;
+    gy += (my - gy) * 0.06;
+    glow.style.transform = `translate(calc(${gx}px - 50%), calc(${gy}px - 50%))`;
+    requestAnimationFrame(loop);
   })();
 }
 
-/* ── SCROLL PROGRESS BAR ─────────────────────────────────── */
-function setupScrollProgress() {
-  const bar = document.getElementById('scroll-progress');
-  if (!bar) return;
-  const update = () => {
-    const scrolled = window.scrollY;
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.width = (scrolled / max * 100) + '%';
-  };
-  window.addEventListener('scroll', update, { passive: true });
-}
-
-/* ── NAV SCROLL EFFECT ───────────────────────────────────── */
-function setupNav() {
-  const nav = document.getElementById('mainNav');
-  if (!nav) return;
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 60);
-  }, { passive: true });
-
-  /* Active link highlight */
-  const links = nav.querySelectorAll('.nav-link');
-  const sections = [...links].map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
-
-  window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(s => {
-      if (window.scrollY >= s.offsetTop - 120) current = '#' + s.id;
-    });
-    links.forEach(l => l.style.color = l.getAttribute('href') === current ? 'var(--white)' : '');
-  }, { passive: true });
-}
-
-/* ── SMOOTH SCROLL ───────────────────────────────────────── */
+/* ═══════════════════════════════════════════════
+   SMOOTH SCROLL (anchor links)
+═══════════════════════════════════════════════ */
 function setupSmoothScroll() {
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
       const target = document.querySelector(a.getAttribute('href'));
-      if (target) target.scrollIntoView({ behavior: 'smooth' });
-    });
-  });
-}
-
-/* ── SCROLL REVEAL (IntersectionObserver) ────────────────── */
-function setupScrollReveal() {
-  const observer = new IntersectionObserver(
-    entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12 }
-  );
-
-  const selectors = [
-    '.project-card',
-    '.edu-item',
-    '.skill-tag',
-    '.process-step',
-    '.quote-card',
-    '.contact-row',
-    '.profile-card-mini',
-    '.reveal-item',
-  ];
-
-  document.querySelectorAll(selectors.join(',')).forEach(el => observer.observe(el));
-}
-
-/* ── STATS COUNTER ───────────────────────────────────────── */
-function startHeroCounters() {
-  const numbers = document.querySelectorAll('.stat-number[data-count]');
-  numbers.forEach(el => {
-    const target = +el.dataset.count;
-    const suffix = el.dataset.suffix || '';
-    const duration = 1800;
-    const start = performance.now();
-
-    const update = (now) => {
-      const elapsed = now - start;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 4); // ease-out quart
-      el.textContent = Math.floor(eased * target) + suffix;
-      if (progress < 1) requestAnimationFrame(update);
-    };
-    requestAnimationFrame(update);
-  });
-}
-
-/* ── PARALLAX ON SCROLL ──────────────────────────────────── */
-function setupParallax() {
-  const photo  = document.getElementById('heroPhoto');
-
-  window.addEventListener('scroll', () => {
-    const y = window.scrollY;
-    if (photo)  photo.style.transform  = `translateY(${y * 0.22}px)`;
-  }, { passive: true });
-}
-
-/* ── TEXT SCRAMBLE ───────────────────────────────────────── */
-class TextScramble {
-  constructor(el) {
-    this.el = el;
-    this.chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$&';
-    this.update = this.update.bind(this);
-  }
-  setText(newText) {
-    const len = newText.length;
-    this.queue = [];
-    for (let i = 0; i < len; i++) {
-      const from = this.el.textContent[i] || '';
-      const to = newText[i];
-      const start = Math.floor(Math.random() * 6);
-      const end   = start + Math.floor(Math.random() * 8) + 4;
-      this.queue.push({ from, to, start, end });
-    }
-    cancelAnimationFrame(this.frameRequest);
-    this.frame = 0;
-    this.update();
-  }
-  update() {
-    let output = '';
-    let complete = 0;
-    this.queue.forEach(({ from, to, start, end }, i) => {
-      if (this.frame >= end) { complete++; output += to; }
-      else if (this.frame >= start) {
-        output += `<span style="color:var(--red)">${this.chars[Math.floor(Math.random() * this.chars.length)]}</span>`;
-      } else { output += from; }
-    });
-    this.el.innerHTML = output;
-    if (complete < this.queue.length) {
-      this.frameRequest = requestAnimationFrame(this.update);
-      this.frame++;
-    }
-  }
-}
-
-function setupScramble() {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const el = entry.target;
-        const text = el.dataset.scramble || el.textContent;
-        const fx = new TextScramble(el);
-        fx.setText(text);
-        observer.unobserve(el);
+      if (!target) return;
+      if (window._locoScroll) {
+        window._locoScroll.scrollTo(target, { offset: -80 });
+      } else {
+        target.scrollIntoView({ behavior: 'smooth' });
       }
+      // Close tray if open
+      document.querySelector('.nav-tray')?.classList.remove('open');
+      document.querySelector('.menu-toggle')?.classList.remove('open');
     });
-  }, { threshold: 0.5 });
-
-  document.querySelectorAll('[data-scramble]').forEach(el => observer.observe(el));
+  });
 }
 
-/* ── MAGNETIC BUTTONS ────────────────────────────────────── */
-function setupMagneticButtons() {
-  document.querySelectorAll('.magnetic-btn').forEach(btn => {
+/* ═══════════════════════════════════════════════
+   NAV: Hamburger Toggle
+═══════════════════════════════════════════════ */
+function setupHamburger() {
+  const toggle = document.querySelector('.menu-toggle');
+  const tray   = document.querySelector('.nav-tray');
+  if (!toggle || !tray) return;
+
+  toggle.addEventListener('click', () => {
+    toggle.classList.toggle('open');
+    tray.classList.toggle('open');
+  });
+
+  // Close on tray link click
+  tray.querySelectorAll('.tray-link').forEach(link => {
+    link.addEventListener('click', () => {
+      toggle.classList.remove('open');
+      tray.classList.remove('open');
+    });
+  });
+}
+
+/* ═══════════════════════════════════════════════
+   MAGNETIC BUTTONS
+═══════════════════════════════════════════════ */
+function setupMagnetic() {
+  document.querySelectorAll('.magnetic-btn, .nav-btn-hire, .btn-hire').forEach(btn => {
     btn.addEventListener('mousemove', e => {
       const r = btn.getBoundingClientRect();
-      const x = e.clientX - r.left - r.width / 2;
+      const x = e.clientX - r.left - r.width  / 2;
       const y = e.clientY - r.top  - r.height / 2;
-      btn.style.transform = `translate(${x * 0.22}px, ${y * 0.22}px)`;
+      btn.style.transform = `translate(${x * 0.2}px, ${y * 0.2}px)`;
     });
-    btn.addEventListener('mouseleave', () => {
-      btn.style.transform = '';
-    });
+    btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
   });
 }
 
-/* ── SCROLL HINT HIDE ────────────────────────────────────── */
-function setupScrollHint() {
-  const hint = document.getElementById('scrollHint');
-  if (!hint) return;
-  window.addEventListener('scroll', () => {
-    hint.style.opacity = window.scrollY > 80 ? '0' : '1';
-  }, { passive: true });
+/* ═══════════════════════════════════════════════
+   CONTACT FORM — Submit Animation
+═══════════════════════════════════════════════ */
+function setupContactForm() {
+  const form = document.getElementById('contactForm');
+  const btn  = form?.querySelector('.submit-btn');
+  if (!form || !btn) return;
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+
+    const span = btn.querySelector('span');
+    const orig = span ? span.textContent : 'Send Message';
+
+    if (typeof gsap !== 'undefined') {
+      gsap.timeline()
+        .to(btn, { scale: 0.94, duration: 0.12 })
+        .to(btn, { scale: 1.06, duration: 0.18, ease: 'back.out(3)' })
+        .to(btn, { scale: 1, duration: 0.2 });
+    }
+
+    if (span) span.textContent = 'Sending...';
+    btn.disabled = true;
+
+    try {
+      const formData = new FormData(form);
+      const res = await fetch('https://formsubmit.co/ajax/riskek038@gmail.com', {
+        method: 'POST',
+        headers: { 
+          'Accept': 'application/json'
+        },
+        body: formData
+      });
+
+      if (res.ok) {
+        if (span) span.textContent = 'Sent! ✓';
+        btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+        form.reset();
+      } else {
+        if (span) span.textContent = 'Error! Try again';
+        btn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
+      }
+    } catch (err) {
+      if (span) span.textContent = 'Error! Try again';
+      btn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
+    }
+
+    setTimeout(() => {
+      if (span) span.textContent = orig;
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 3500);
+  });
 }
 
-/* ── BUTTON HANDLERS ─────────────────────────────────────── */
-function setupButtons() {
-  const viewAll = document.getElementById('viewAllBtn');
-  if (viewAll) {
-    viewAll.addEventListener('click', () => {
-      document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
-    });
-  }
-
-  const quotePlus = document.getElementById('quotePlusBtn');
-  if (quotePlus) {
-    quotePlus.addEventListener('click', () => {
-      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-    });
-  }
-
-  const prevBtn = document.getElementById('prevProjectBtn');
-  const nextBtn = document.getElementById('nextProjectBtn');
-  const grid = document.getElementById('projectsGrid');
-  
-  if (prevBtn && nextBtn && grid) {
-    const getScrollAmount = () => {
-      const card = grid.querySelector('.project-card');
-      return card ? card.offsetWidth + 16 : 300; // card width + gap
-    };
-
-    prevBtn.addEventListener('click', () => {
-      grid.scrollBy({ left: -getScrollAmount(), behavior: 'smooth' });
-    });
-
-    nextBtn.addEventListener('click', () => {
-      grid.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
-    });
-  }
-}
-
-/* ── INIT ────────────────────────────────────────────────── */
+/* ═══════════════════════════════════════════════
+   INIT
+═══════════════════════════════════════════════ */
 document.addEventListener('DOMContentLoaded', () => {
-  /* Render content first */
   renderProjects();
-  renderSkills();
-  renderMyProjects();
-  renderProcess();
   renderContact();
-
-  /* Setup animations */
-  setupLoader();
   setupCursor();
-  setupScrollProgress();
-  setupNav();
   setupSmoothScroll();
-  setupScrollReveal();
-  setupParallax();
-  setupScramble();
-  setupMagneticButtons();
-  setupScrollHint();
-  setupButtons();
+  setupHamburger();
+  setupMagnetic();
+  setupContactForm();
+
+  // Preloader runs first; revealHero() & initScroll() are called inside it
+  initPreloader();
 });
