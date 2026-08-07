@@ -82,7 +82,7 @@ const projects = [
     title: "Website Hot Wheels",
     desc: "Sebuah antarmuka frontend e-commerce bertema retro-pixel dengan estetika gelap (dark mode) yang dirancang khusus untuk para kolektor mainan diecast Hot Wheels.",
     overview: "Hot Wheels Collector Store adalah proyek pengembangan antarmuka web e-commerce interaktif yang berfokus pada komunitas kolektor mainan diecast. Menggunakan gaya visual bertema pixel-art dengan palet warna gelap yang maskulin dan aksen merah-kuning, platform ini menghadirkan pengalaman jelajah (browsing) yang imersif untuk produk-produk mobil langka, penjelajahan kategori produk, serta informasi keunggulan layanan toko.",
-    year: "2024", role: "DESIGN & FRONT-END",
+    year: "2025", role: "DESIGN & FRONT-END",
     stack: ["Laravel", "PHP", "Tailwind"],
     links: [
       { label: "Lihat Selengkapnya", href: "#", isModal: true },
@@ -96,8 +96,8 @@ const projects = [
     title: "Aplikasi TrifHub",
     desc: "Platform digital yang mempertemukan pembeli dan penjual untuk melakukan transaksi jual-beli barang bekas layak pakai (pre-loved / thrift) secara mudah, aman, dan efisien.",
     overview: "ThriftHub adalah aplikasi berbasis mobile yang dikembangkan untuk memfasilitasi tren fashion berkelanjutan (sustainable fashion) melalui jual-beli barang thrift. Aplikasi ini dirancang dengan antarmuka yang ramah pengguna (user-friendly) dan navigasi yang intuitif untuk memberikan pengalaman berbelanja serta berbisnis daring yang optimal.",
-    year: "2024", role: "DESIGN, BACK-END & FRONT-END",
-    stack: ["Flutter", "Dart", "Firebase", "Figma", "PostgreSQL"],
+    year: "2026", role: "DESIGN, BACK-END & FRONT-END",
+    stack: ["Flutter", "Dart", "Supabase", "Figma", "PostgreSQL"],
     links: [
       { label: "Lihat Selengkapnya", href: "#", isModal: true },
       { label: "Source", href: "https://github.com/mdvckr/TrifHub" },
