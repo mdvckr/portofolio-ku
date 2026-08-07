@@ -91,8 +91,8 @@ const projects = [
   },
   {
     id: "Aplikasi TrifHub",
-    img: "assets/img/project-7.png",
-    gallery: ["assets/img/project-7.png"],
+    img: "assets/img/Project-7.png",
+    gallery: ["assets/img/Project-7.png"],
     title: "Aplikasi TrifHub",
     desc: "Platform digital yang mempertemukan pembeli dan penjual untuk melakukan transaksi jual-beli barang bekas layak pakai (pre-loved / thrift) secara mudah, aman, dan efisien.",
     overview: "ThriftHub adalah aplikasi berbasis mobile yang dikembangkan untuk memfasilitasi tren fashion berkelanjutan (sustainable fashion) melalui jual-beli barang thrift. Aplikasi ini dirancang dengan antarmuka yang ramah pengguna (user-friendly) dan navigasi yang intuitif untuk memberikan pengalaman berbelanja serta berbisnis daring yang optimal.",
